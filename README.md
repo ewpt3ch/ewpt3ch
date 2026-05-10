@@ -1,4 +1,7 @@
-## Hi there 👋
+I'm Eric, I enjoy building backend systems and tools in Go and Python.
+
+Backend systems and infrastructure tooling are a facinating challenge in transforming a complex problem into a workable, maintainable solution. Go has an elegant simplicity and is still very performant and capable in this field. Python has a diverse eco system that brings power and flexibility to tooling and orchestration.
+
 
 <!--
 **ewpt3ch/ewpt3ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
